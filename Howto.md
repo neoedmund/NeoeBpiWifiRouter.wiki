@@ -19,10 +19,10 @@
                     |                       |                           |
                     +-----------------------+                           +---> clients (Android, iOS)
   ```
-    Install hostapd:
-    `apt-get install hostapd`
 
-    ```
+    Install hostapd:    `apt-get install hostapd`
+
+  ```
   # cat /etc/hostapd/hostapd.conf
   interface=wlan0
   ssid=YOUR_WIFI_SSID
@@ -37,13 +37,13 @@
   rsn_pairwise=CCMP
 
   macaddr_acl=0
-    ```
-    Here we enabled 11g, you can also enable 11n on your needs, like add
-    ```
+  ```
+  Here we enabled 11g, you can also enable 11n on your needs, like add
+  ```
   ieee80211n=1          # 802.11n support
   wmm_enabled=1         # QoS support
-    ```
-    to the config file, just be sure that your hardware supports the features.
+  ```
+  to the config file, just be sure that your hardware supports the features.
 
   We also need to set the ip address for wlan0(the wifi adapter)
   ```
