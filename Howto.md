@@ -1,6 +1,9 @@
 # Steps of turning Banana Pi/Pro into a wireless router.
 
 
+![](https://raw.githubusercontent.com/neoedmund/NeoeBpiWifiRouter/master/DSC_0099_s.jpg)
+
+
 ### Linux
 
   You can install any linux distro avaliable on BPi, see http://www.lemaker.org/resources/9-38/image_files.html
