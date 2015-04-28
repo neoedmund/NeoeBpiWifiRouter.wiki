@@ -22,6 +22,28 @@
                     |                       |                           |
                     +-----------------------+                           +---> clients (Android, iOS)
   ```
+  Another topology of  Gbps Ethernet home network
+  ```
++----------------------+
+|1Gbps Ethernet  Switch|
++---------+------------+
+          |
+          |-------- EPON/GPON Modem   [192.168.1.1]  ------ internet
+          |
+          |-------- BPI (pppoe to Modem)  [192.168.1.2(as default gateway of other devices)]
+          |
+          |-------- PC 1
+          |
+          |-------- PC 2
+          |
+          |-------- PC 3
+          |
+          |-------- Wifi AP Station
+          |
+
+  ```
+
+
 
     Install hostapd:    `apt-get install hostapd`
 
